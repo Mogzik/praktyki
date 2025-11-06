@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #1c1e26;
+  color: #ffffff;
+}
+
+.portfolio {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.portfoliotitle {
+  font-size: 3rem;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.portfoliofilters {
+  margin-bottom: 50px;
+}
+
+.portfoliofilters ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.portfoliofilters ul li {
+  position: relative;
+  cursor: pointer;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.portfoliofilters ul li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background-color: #ffffff;
+}
+
+.portfoliofilters ul li:hover::after {
+  width: 100%;
+}
+
+.portfoliogrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.portfolioitem {
+  background: #1a1c24;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.portfolioitem img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.portfolioitem__info {
+  padding: 15px;
+}
+
+.portfolioitem h3 {
+  font-size: 1rem;
+  margin: 10px 0 5px;
+}
+
+.portfolioitem p {
+  font-size: 0.85rem;
+  color: #aaaaaa;
+  margin: 0;
+}
